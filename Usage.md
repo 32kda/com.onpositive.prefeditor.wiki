@@ -1,6 +1,4 @@
-# Usage
-
-To see the view, choose _Window > Show View > Other_, from the list select category _Preferences_ and view _Preferences_
+To open the view, choose _Window > Show View > Other_, from the list select category _Preferences_ and view _Preferences_
 
 The main part of this view is a table containing preferences stored in selected folder, which has two columns, Key and Value. Double click some item in "Value" column to edit it. Key changing is not supported, you need to remove old and create new one
 
