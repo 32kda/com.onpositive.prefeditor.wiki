@@ -26,6 +26,9 @@ To open the view, choose _Window > Show View > Other_, from the list select cate
 
 Please refer [Usage](https://github.com/32kda/com.onpositive.prefeditor/wiki/Usage) page for more details
 
+## License
+All the code is licensed under [Eclipse Public License - v 1.0](https://www.eclipse.org/legal/epl-v10.html)
+
 ## To Be Done
 * Support editing preferences for currently running platform
 * Introduce filtering
