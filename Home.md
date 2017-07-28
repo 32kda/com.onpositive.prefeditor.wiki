@@ -21,7 +21,7 @@ OR
 
 Go to your Eclipse/Eclipse-based IDE, open _Help_-> _Install new Software..._ Paste the following URL into "Work with:" text field: https://32kda.github.io/com.onpositive.prefeditor/
 
-##Usage
+## Usage
 To see the view, choose _Window > Show View > Other_, from the list select category _Preferences_ and view _Preferences_
 Please refer [Usage](https://github.com/32kda/com.onpositive.prefeditor/wiki/Usage) page for more details
 
