@@ -11,7 +11,7 @@ The main purpose of this plugin is debugging Eclipse plugins you create. While c
 
 This editor is provided "AS IS", with absolutely no warranty. Author is not responsible for any software problems, data loss etc. caused by it's usage.
 
-##Toolbar actions
+## Toolbar actions
 
 Use "Open Preferences" action to open some folder with preferences. Dialog would be opened, in which you can coose some previously selected location using combo or choose new location using links:
 
