@@ -5,7 +5,7 @@ The main part of this view is a table containing preferences stored in selected 
 ## Important!
 There's no working copy/dirty state used. Your changes are immediately saved to preference file. 
 
-The main purpose of this plugin is debugging Eclipse plugins you create. While changing preferences for someone else's plugins, please be sure you know what you do - preferences are inner stuff for plugins, and their values are usually assumed to be correct. 
+The main purpose of this plugin is debugging Eclipse plugins you create. While changing preferences for someone else's plugins, please be sure you know what you do - preferences are inner stuff for plugins, and their values are usually assumed to be correct, with no additional checks being done for preference values.
 
 This editor is provided "AS IS", with absolutely no warranty. Author is not responsible for any software problems, data loss etc. caused by it's usage.
 
