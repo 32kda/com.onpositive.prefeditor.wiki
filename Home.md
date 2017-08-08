@@ -7,9 +7,9 @@ Eclipse Preference Editor would be useful for developers debugging Eclipse/RCP a
 You are supposed to know Eclipse Plug-in/RCP development basics, if you need to edit preference. I can recommend [this tutorial](http://www.vogella.com/tutorials/EclipsePreferences/article.html) if you want to read more about Eclipse preferences, their scopes and other related details.
 ## Editing modes
 Since version 1.1, both "offline" (preference files) and "online" (running platform) editing modes are supported. Only "Offline" was supported before.
-### "Offline" editing
+### "Folder"/"Offline" editing
 This mode allows changing preferences by editing special files containing them prior to launching particular IDE or workspace, changes are saved to corresponding files immediately. 
-### "Online" editing
+### "Platform"/"Online" editing
 "Online" editing allows you to edit preferences from currently running platform. For now, plugin does not listen to preference changes, please use "reload" button to refresh view content.
 
 ## Important!
@@ -37,3 +37,4 @@ All the code is licensed under [Eclipse Public License - v 1.0](https://www.ecli
 
 * Introduce filtering
 * Introduce listening to running platform preference changes
+* Don't allow to edit Defalut and Bundle Defaults preferences in "Platform" mode, since they are read-only and any changes are ignored 
