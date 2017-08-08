@@ -4,7 +4,7 @@ Eclipse Preference Editor would be useful for developers debugging Eclipse/RCP a
 
 ### What is preferences?
 
-You are supposed to know Eclipse Plug-in/RCP development basics, if you need to edit preference. I can recommend `[this tutorial](http://www.vogella.com/tutorials/EclipsePreferences/article.html)` if you want to read about Eclipse preferences, their scopes and other related details.
+You are supposed to know Eclipse Plug-in/RCP development basics, if you need to edit preference. I can recommend [this tutorial](http://www.vogella.com/tutorials/EclipsePreferences/article.html) if you want to read about Eclipse preferences, their scopes and other related details.
 ## Editing modes
 Since version 1.1, both "offline" (preference files) and "online" (running platform) editing modes are supported. Only "Offline" was supported before.
 ### "Offline" editing
