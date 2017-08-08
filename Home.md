@@ -1,12 +1,16 @@
 # Preference Editor
 
 Eclipse Preference Editor would be useful for developers debugging Eclipse/RCP applications - it allows to view/edit preferences from the workspace, configuration area, debugged configuration area or some arbitrary folder.
-### "Offline" editing
-Editing can be done "offline", prior to launching particular IDE or workspace, changes are saved to corresponding files immediately. 
-### "Online" editing
-For now, no fully "online" changes possible - preferences are saved to files, which is also possible when IDE using these preferences is launched, but you can't be sure, when changed values would be picked and whether they wouldn't be rewrittten.
 
-Introducing ability to edit preferences of currently running platform is in neareast plans
+### What is preferences?
+
+You are supposed to know Eclipse Plug-in/RCP development basics, if you need to edit preference. I can recommend `[this tutorial](http://www.vogella.com/tutorials/EclipsePreferences/article.html)` if you want to read about Eclipse preferences, their scopes and other related details.
+## Editing modes
+Since version 1.1, both "offline" (preference files) and "online" (running platform) editing modes are supported. Only "Offline" was supported before.
+### "Offline" editing
+This mode allows changing preferences by editing special files containing them prior to launching particular IDE or workspace, changes are saved to corresponding files immediately. 
+### "Online" editing
+"Online" editing allows you to edit preferences from currently running platform. For now, plugin does not listen to preference changes, please use "reload" button to refresh view content.
 
 ## Important!
 
@@ -30,5 +34,6 @@ Please refer [Usage](https://github.com/32kda/com.onpositive.prefeditor/wiki/Usa
 All the code is licensed under [Eclipse Public License - v 1.0](https://www.eclipse.org/legal/epl-v10.html)
 
 ## To Be Done
-* Support editing preferences for currently running platform
+
 * Introduce filtering
+* Introduce listening to running platform preference changes
