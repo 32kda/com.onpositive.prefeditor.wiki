@@ -1,6 +1,6 @@
 To open the view, choose _Window > Show View > Other_, from the list select category _Preferences_ and view _Preferences_
 
-The main part of this view has two tabs with tables. First one, named "Folder", contains a table with preferences stored in selected folder. Second one, "Platform", contains preferences for running Eclipse platform. Table has two columns, Key and Value. Double click some item in "Value" column to edit it. Key changing is not supported, you need to remove old and create new one. Top level nodes in tree view mode and name preffix in flat mode contains bundle id for folder preferences. For platform preferences, it's preffixed with preference scope, like /configuration/x.y.z
+The main part of this view has two tabs with tables. First one, named "Folder", contains a table with preferences stored in selected folder. Second one, "Platform", contains preferences for running Eclipse platform. Table has two columns, Key and Value. Double click some item in "Value" column to edit it. Key changing is not supported, you need to remove old and create new one. Top level nodes in tree view mode and name preffix in flat mode contains bundle id for folder preferences. For platform preferences, it's preffixed with preference scope, like _/configuration/x.y.z_.
 If you want to read more about preferences and scopes, please refer [this tutorial](http://www.vogella.com/tutorials/EclipsePreferences/article.html).
 
 ## Important!
