@@ -4,7 +4,7 @@ The main part of this view has two tabs with tables. First one, named "Folder", 
 If you want to read more about preferences and scopes, please refer [this tutorial](http://www.vogella.com/tutorials/EclipsePreferences/article.html).
 
 ## Important!
-There's no working copy/dirty state used. Your changes are immediately saved to preference file. 
+There's no working copy/dirty state used. Your changes are immediately saved to preference file or platform preferences node. 
 
 The main purpose of this plugin is debugging Eclipse plugins you create. While changing preferences for someone else's plugins, please be sure you know what you do - preferences are inner stuff for plugins, and their values are usually assumed to be correct, with no additional checks being done for preference values. 
 
@@ -26,6 +26,8 @@ In "Folder" mode, use "Open Preferences" action to open some folder with prefere
 For all options except 1 view will try to locate preference folder for chosen workspace/installation/launch cfg and would remember it's location.
 
 You can use dropdown for this action to choose one of the previously selected folders
+
+From "Platform" mode, use "Show Read-Only nodes" action (icon with crossed pencil) to show read-only _default_ and _bundle defaults_ preferences
 
 Use "Reload" action to reload preference values from current folder
 
