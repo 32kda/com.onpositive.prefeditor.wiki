@@ -4,25 +4,25 @@ Eclipse Preference Editor would be useful for developers debugging Eclipse/RCP a
 
 ### What is preferences?
 
-You are supposed to know Eclipse Plug-in/RCP development basics, if you need to edit preference. I can recommend [this tutorial](http://www.vogella.com/tutorials/EclipsePreferences/article.html) if you want to read more about Eclipse preferences, their scopes and other related details.
+You are supposed to know [Eclipse](https://www.eclipse.org/) Plug-in/RCP development basics, if you need to edit preference. I can recommend [this tutorial](http://www.vogella.com/tutorials/EclipsePreferences/article.html) if you want to read more about Eclipse preferences, their scopes and other related details.
+
 ## Editing modes
 Since version 1.1, both "offline" (preference files) and "online" (running platform) editing modes are supported. Only "Offline" was supported before.
-### "Folder"/"Offline" editing
-This mode allows changing preferences by editing special files containing them prior to launching particular IDE or workspace, changes are saved to corresponding files immediately. 
-### "Platform"/"Online" editing
-"Online" editing allows you to edit preferences from currently running platform. For 
 
-### Tracking platform preferences/preference files changes
-Since 1.3.0, plugin can listen to preference changes and refresh view automatically for both modes. Alternatively, you can turn off tracking and use "reload" button to refresh view content.
+### "Folder"/"Offline" editing
+This mode allows changing preferences by editing special files containing them prior to launching particular IDE or workspace, changes are saved to corresponding files immediately.
+ 
+### "Platform"/"Online" editing
+"Online" editing allows you to edit preferences from currently running platform. Since 1.3.0, plugin can listen to preference changes and refresh view automaticaly. Alternatively, you can turn off tracking and use "reload" button to refresh view content.
 
 ## Important!
 
-The main purpose of this plugin is debugging Eclipse plugins you create. While changing preferences for someone else's plugins, please be sure you know what you do - preferences are inner stuff for plugins, and their values are usually assumed to be correct. 
+The main purpose of this plugin is debugging Eclipse plugins you create. While changing preferences for someone else's plugins, please be sure you know what you do - preferences are inner stuff for plugins, and their values are usually assumed to be correct, with no extra checks performed. 
 
-This editor is provided "AS IS", with absolutely no warranty. Author is not responsible for any software problems, data loss etc. caused by it's usage.
+This editor is provided *"AS IS"*, with absolutely no warranty. Author is not responsible for any software problems, data loss etc. caused by it's usage.
 
 ## Installation
-Drag "Install" button from Eclipse Marketplace into your IDE. URL: https://marketplace.eclipse.org/content/preference-editor
+Drag "Install" button from [Eclipse Marketplace page](https://marketplace.eclipse.org/content/preference-editor) into your IDE. 
 
 OR
 
@@ -38,6 +38,6 @@ All the code is licensed under [Eclipse Public License - v 1.0](https://www.ecli
 
 ## To Be Done
 
-* Introduce listening to running platform preference changes
-* Better filtering configuration, like filtering off selected scopes for platform preferences
-* Possibly - importing, exporting preferences to file and opening pref file location (does someone need such a features?)
+ * Simple content assist, like "true/false" suggestion for some props
+ * Possibly - importing preferences from file and opening pref file location (does someone need such a features?)
+ * Better filtering configuration, like filtering off selected scopes for platform preferences
