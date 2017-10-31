@@ -29,6 +29,10 @@ You can use dropdown for this action to choose one of the previously selected fo
 
 From "Platform" mode, use "Show Read-Only nodes" action (icon with crossed pencil) to show read-only _default_ and _bundle defaults_ preferences
 
+"Collapse All" - collapses all expanded nodes
+
+"Track" (icon with glasses) - toggle watching preference changes and updating tree if they happened
+
 Use "Reload" action to reload preference values from current folder
 
 Use "Toggle hierarchical/flat view" to view preference entries either as a tree with bundle id's being first level nodes or as flat list with items like "bundle.id/key=value" You can use "Collapse All" action in tree mode to collapse all expanded subtrees.
@@ -38,3 +42,10 @@ Use "Add" (plus button) to add new preference. In "Folder" mode you need to spec
 Use "Remove preference" (red cross button) to remove either preference key-value pair or whole node/bundle preference file. Removing file needs approval.
 
 Use "Copy" action to copy node/bundle id or preference key to clipboard
+
+Right-click a preference or preference node to see context meny, from which you can add preference, and also
+
+* "Copy key/name" - copy preference key/name to clipboard
+* "Copy value" - copy preference value to clipboard
+* "Edit value..." (for key-value pairs only) - edit value in dialog with multiline text editor. Convenient for editing long/multiline values
+* "Export prefs" (for preference nodes, avail only in Hierarchical view) - export whole node to file. By default, file will have name of exported node and extensions _.prefs_ (e.g. _org.eclipse.jdt.ui.prefs_)
